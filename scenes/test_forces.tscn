@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cjjlyfy7kail8"]
+
+[ext_resource type="Sky" uid="uid://xkjmqq2yhjdw" path="res://shaders/new_sky.tres" id="1_nm5pf"]
+[ext_resource type="PackedScene" uid="uid://cvh163fbk72sx" path="res://objects/new_player.tscn" id="2_1r33y"]
+
+[sub_resource type="Environment" id="Environment_aqrfm"]
+background_mode = 2
+sky = ExtResource("1_nm5pf")
+glow_enabled = true
+glow_normalized = true
+
+[node name="TestForces" type="Node3D" unique_id=1318930415]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1028012867]
+environment = SubResource("Environment_aqrfm")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2096840162]
+transform = Transform3D(1, 0, 0, 0, 0.732222, 0.68106604, 0, -0.68106604, 0.732222, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Player" parent="." unique_id=853351773 instance=ExtResource("2_1r33y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01, 0, 0)

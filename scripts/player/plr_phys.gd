@@ -188,7 +188,8 @@ func _ready():
 	standing_constraint.global_rotation = phys_torso.global_rotation
 	standing_constraint.node_b = phys_torso.get_path()
 	standing_constraint.node_a = desired_standing.get_path()
-	neck_constraint.node_b = neck_body.get_path()
+	# used for neck physical rotations
+	#neck_constraint.node_b = neck_body.get_path()
 	torso_rotation_constraint.node_b = desired_torso.get_path()
 	upright_constraint.node_b = desired_upright.get_path()
 
